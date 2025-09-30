@@ -26,6 +26,7 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.55.1",
+    "@tailwindcss/postcss": "^4.1.13",
     "@types/bun": "^1.2.23",
     "@types/eslint": "^9.6.1",
     "@types/node": "^24.6.0",
