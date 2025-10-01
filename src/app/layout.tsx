@@ -1,6 +1,8 @@
 import '../styles/globals.css';
 import type { Metadata } from 'next';
 import { AppProviders } from './providers';
+import { KeyboardShortcuts } from '@/components/KeyboardShortcuts';
+import { FullscreenToggle } from '@/components/FullscreenToggle';
 
 export const metadata: Metadata = {
   title: 'StudySync',
@@ -11,7 +13,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" suppressHydrationWarning>
       <body>
-        <AppProviders>{children}</AppProviders>
+        <AppProviders>
+          {children}
+          <KeyboardShortcuts />
+          <FullscreenToggle />
+        </AppProviders>
       </body>
     </html>
   );
