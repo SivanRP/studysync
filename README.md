@@ -358,8 +358,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- 📧 Email: support@studysync.app
-- 💬 Discord: [StudySync Community](https://discord.gg/studysync)
+- 📧 Email: sivanp515@gmail.com
 - 📖 Documentation: [docs.studysync.app](https://docs.studysync.app)
 - 🐛 Issues: [GitHub Issues](https://github.com/yourusername/studysync/issues)
 
